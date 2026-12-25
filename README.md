@@ -1,5 +1,7 @@
 # dun 盾
 
+> 本仓库是 [byJoey/dun](https://github.com/byJoey/dun) 的个人修改版，原项目作者 byJoey。唯一改动：Hysteria2 混淆由 gecko 改为 salamander，兼容 dae 内核及老客户端。覆盖安装不改配置，订阅自动同步。
+
 一条命令装好三种节点：Reality 偷自己、AnyTLS、套 Cloudflare 的 VLESS + WS；线路差的机器还可以加装 Hysteria2。装完输入 `dun` 就能管理。
 
 dun 是一个 Go 写的单文件程序。节点由官方 sing-box 跑，伪装站、订阅和证书续期由 dun 自己的后台服务负责。
