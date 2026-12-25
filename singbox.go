@@ -133,8 +133,7 @@ func sbConfig(st *State) (map[string]any, int) {
 			"tls": map[string]any{"enabled": true, "server_name": st.TLS.Host, "alpn": []string{"h3"},
 				"certificate_path": certFile, "key_path": keyFile},
 		}
-		in["obfs"] = map[string]any{"type": "gecko", "password": h.Obfs,
-			"min_packet_size": h.MinPkt, "max_packet_size": h.MaxPkt}
+		in["obfs"] = map[string]any{"type": "salamander", "password": h.Obfs}
 		inb = append(inb, in)
 	}
 	if w := st.WS; w != nil {

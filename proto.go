@@ -526,7 +526,7 @@ var hopUsable = func() bool {
 	return true
 }
 
-const hy2ClientHint = "v2rayNG 2.3.15 导入 Hy2 链接会使用 salamander，连不上 dun 的 gecko 节点。请用支持 gecko 的客户端，例如 mihomo 1.19.34 或 sing-box 1.14 及以上版本。"
+const hy2ClientHint = "Hy2 节点使用 salamander 混淆，主流客户端均支持。"
 
 func installHy2(st *State) {
 	if st.Hy2 != nil {
@@ -534,7 +534,7 @@ func installHy2(st *State) {
 		return
 	}
 	hr()
-	info("安装 Hysteria2：gecko 混淆 + 端口跳跃，参数每台机器随机")
+	info("安装 Hysteria2：salamander 混淆 + 端口跳跃，参数每台机器随机")
 	port := askUDPPort(st, randUDPPort())
 	pub := askPubPort(st, port)
 	h := newHy2(port, pub)

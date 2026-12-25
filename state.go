@@ -66,12 +66,12 @@ type AnyTLS struct {
 	Padding  []string `json:"padding,omitempty"` // 每台机器随机生成的填充方案
 }
 
-// 一律 gecko 混淆 + 端口跳跃，包长、端口段、跳跃间隔每台机器随机
+// 一律 salamander 混淆 + 端口跳跃，包长、端口段、跳跃间隔每台机器随机
 type Hy2 struct {
 	Port     int    `json:"port"` // UDP
 	PubPort  int    `json:"pub_port"`
 	Password string `json:"password"`
-	Obfs     string `json:"obfs"` // gecko 密码
+	Obfs     string `json:"obfs"` // salamander 密码
 	MinPkt   int    `json:"min_pkt"`
 	MaxPkt   int    `json:"max_pkt"`
 	CMinPkt  int    `json:"cmin_pkt"` // 客户端用的另一组
